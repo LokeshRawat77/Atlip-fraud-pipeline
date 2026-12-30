@@ -20,8 +20,8 @@ GOLD = f"{CATALOG}.atliq_gold"              # features, model scores, insights f
 # 2. LAKEBASE (managed Postgres): the live app database + real-time fraud checks
 # =====================================================================================
 LAKEBASE_PROJECT = "atliq-pay"
-PGHOST = "ep-cool-meadow-d889be6t.database.us-east-2.cloud.databricks.com"                  
-ENDPOINT_NAME = "projects/atlip-pay-lb/branches/production/endpoints/primary"     
+PGHOST = "your-lakebase-host-here"                                          # <-- PASTE: project > Connect > Host
+ENDPOINT_NAME = "projects/your-project/branches/production/endpoints/primary"   # <-- PASTE: production > Computes > resource name
 PGDATABASE = "databricks_postgres"
 LAKEBASE_CATALOG = "atliq_pay_db"           # the same Postgres database, registered in Unity Catalog (read-only mirror)
 
