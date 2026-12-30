@@ -20,9 +20,9 @@ This project catches fraud **while it happens**, explains every flag in plain En
 
 | Overview | Review queue |
 |---|---|
-| ![Fraud Ops app — Overview](images/overview.png) | ![Fraud Ops app — Review queue](images/review-queue.png) |
+| ![Fraud Ops app — Overview](ui-images/overview.png) | ![Fraud Ops app — Review queue](ui-images/review-queue.png) |
 
-![Fraud Ops app — Rules](images/rules.png)
+![Fraud Ops app — Rules](ui-images/rules.png)
 
 ---
 
